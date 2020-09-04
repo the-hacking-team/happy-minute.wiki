@@ -1,12 +1,14 @@
 # Workflow
 
-## Les branches features, develop, et master
+## Protected branches: develop and master
 
-Les principe est de protéger au maximum la branche master qui est celle présenté au client, ou ici au jury, qui doit rester fonctionnelle et stable. Elle ne reçoit aucun commit direct, et ne peut avoir un pull request que de la branche develop. Cette branche est en permanence sur le site en production sur heroku.
+The main idea is to keep the `master` branch clean and functional, even if not completely up to date. No commits are made to `master` and pull requests should only be made from the `develop` branch. This branch is protected and needs 2 reviewers before a merge can be made.
 
-La branche develop ne reçoit elle non plus aucun commit direct, elle est cependant destinée à évoluer plus régulièrement que master puis qu'elle reçoit des pull request des branches features. Cette branche est également en permanence déployée sur heroku, sur un second site de test.
+In this project, the `develop` branch is set as the default branch, so any pull requests default to `develop`. This branch is intended to be more up to date, even if any merge should be made through a pull request, reviews are only suggested and not mandatory.
 
-Les branches features sont destinées à recevoir les commits successifs relatifs à une nouvelle fonctionnalité à implémenter, avant d'être intégrée dand la branche develop. Sa durée de vie est donc assez limitée. Il n'y a pas de site heroku spécifiquement dédié à une branche feature, c'est la responsabilité de développeur qui travaille sur cette branche de tester le comportement sur heroku (push sur son heroku perso) avant de demander un pull sur develop.
+## Feature branches
+
+Feature branches should be made from and up to date `develop`, and when the feature is ready a pull request to develop can be made.
 
 ## Quelques ajouts : hotfix et release
 
