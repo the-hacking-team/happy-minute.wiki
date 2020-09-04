@@ -16,48 +16,47 @@ When a bug reached `master` it is necessary to create a new branch from `master`
 
 It is also possible to define `release` branches, between `develop` and `master`. The idea is to freeze new functionalities from a current `develop` and include only bug fixes (no new features). 
 
-## Ok, and now what do I type? where do I click?
+## OK... What do I type? Where do I click?
 
 ### develop and master branches
 
-La branche master est présente par défaut sur git. On ajoute une intégration dans heroku pour qu'elle se déploie automatiquement.
+`master` and `develop` branches should be automatically synchronized with heroku.
+
 ![Screenshot 2020-08-28 233550](https://user-images.githubusercontent.com/37190085/91617034-5a1e1880-e987-11ea-837d-fbf3dd3ad36e.jpg)
 
-On crée une branche develop qu'on push sur github (le `-b` signifie nouvelle branche, `origin` est un nom de remote qui signifie ici GitHub) : 
+To create the `develop` branch from master (`-b` for new branch, `origin` is the default name of a remote): 
 ```
 git checkout -b develop
 git push -u origin develop
 ```
 
-Comme pour la branche master on ajoute une intégration heroku, sur un second site.
+### Using a feature branch
 
-### workflow classique
-
-On se positionne sur develop, qu'on garde toujours à jour : 
+First step is always to make sure our local `develop` branch is up to date: 
 ```
 git checkout develop
 git pull
 ```
 
-A partir de là on créé une branche feature : 
+Then a feature branch can be created:
 ```
-git checkout -b add-devise
-```
-
-Et on peut travailler en pensant à commit assez régulièrement (dans l'idéal des jolis messages, pas juste une ligne avec `-m`). On peut aussi push notre branche sur GitHub pour que tout le monde puisse voir où on en est.
-```
-git push -u origin add-devise
-[work]
-git add . && git commit -m "Ajout du modèle User avec devise" && git push
-[work]
+git checkout -b devise-for-owners
 ```
 
-De temps en temps, et en particulier quand on s'apprête à proposer nos modifications sur develop, on met à jour nos branches avec des modifications qui auraient été faites upstream.
+Work can be done in this feature branch with regular commits and pushes:
+```
+git push -u devise-for-owners
+[work]
+git add . && git commit -m "Owner model with devise" && git push
+[work]
+git add . && git commit -m "Navbar links updated" && git push
+...
+```
+
+From times to times, and especially before creating a pull request, it is necessary to keep track of any upstream changes in `develop`:
 ```
 git checkout develop
-git pull                # Ici normalement tout va bien (pas de conflits possibles)
+git pull                # There should be no conflicts
 git checkout add-devise
-git merge develop       # Ici on gère les conflits éventuels (et dans ce cas on termine par un git commit, sinon il est déjà fait au merge sans conflit)
+git merge develop       # Conflicts can happen here and should be fixed
 ```
-
-Maintenant on pourrait tout à fait faire un `git checkout develop && git merge add-devise`. Je suggère que pour tout les merge dans develop (comme pour ceux sur master) on ouvre plutôt un pull request sur GitHub, on informe éventuelle l'équipe qui peut regarder ce qui va être merge et commenter. On peut aussi demander à GitHub d'attendre que X personnes aient validés avant que le merge se fasse.
