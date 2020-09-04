@@ -10,18 +10,15 @@ In this project, the `develop` branch is set as the default branch, so any pull 
 
 Feature branches should be made from and up to date `develop`, and when the feature is ready a pull request to develop can be made.
 
-## Quelques ajouts : hotfix et release
+## hotfix and release branches
 
-Le premier ajout dans ce workflow à considérer est la notion de hotfix. Si un bug est découvert alors que le code a déjà atteint master, on n'attend pas de repasser par toutes les étapes standards, on créé une branche hotfix pour ce bug à partir de master, on corrige le bug, puis on intègre directement à master et develop.
+When a bug reached `master` it is necessary to create a new branch from `master`, fix the bug, and merge this hotfix branch directly to master and develop.
 
-Ensuite dans ce process il y a une certaine protection de master puisqu'une modification doit passer par develop avant d'atteindre master. Cependant la branche develop évolue parfois un peu vite et ne parait pas assez stabilisée pour être envoyée sur master. On peut alors définir une branche qui vient se caler entre develop et master, qui freeze les fonctionnalités et n'intègre que les bug fix de develop.
+It is also possible to define `release` branches, between `develop` and `master`. The idea is to freeze new functionalities from a current `develop` and include only bug fixes (no new features). 
 
-**Commentaire (MV)** Pour un projet sur une semaine, une branche release me parait un peu overkill, mais pourquoi pas en faire une à l'approche de la deadline, ça fait une petite sécurité supplémentaire.
+## Ok, and now what do I type? where do I click?
 
-
-## Et concrètement ça se passe comment ?
-
-### branches develop et master
+### develop and master branches
 
 La branche master est présente par défaut sur git. On ajoute une intégration dans heroku pour qu'elle se déploie automatiquement.
 ![Screenshot 2020-08-28 233550](https://user-images.githubusercontent.com/37190085/91617034-5a1e1880-e987-11ea-837d-fbf3dd3ad36e.jpg)
