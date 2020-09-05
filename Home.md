@@ -2,4 +2,4 @@
 
 See [Workflow](Workflow) on how to contribute
 
-See [Milestones](Milestones) for the features for each milestone
+See [Milestones](Milestones) with the features for each milestone
