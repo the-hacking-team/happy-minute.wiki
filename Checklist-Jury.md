@@ -3,21 +3,18 @@
 ## Meeting with mentor, Sept. 2nd
 
 * **Follow recommendations** Félix will give us at the end of the first week
+* **Mobile first** : we should be careful how we present our app. Being responsive is usually not a criteria
+* **No french** As much english as possible, and absolutely no french in code or comments
+* **Nobody use tests** : would be nice, but we should not waste time
+* **Rubocop** : we could use it, jury might
+* **AJAX** is really not modern (everyone use a framework like React)
+* **Use bootstrap** and don't modify original file. We can override some classes, and check inclusion order of CSS files
+* **CSS class naming** : bootstrap classes are SEO-friendly. Otherwise BEM is a nive convention
+* **Alternatives to HTML** : JSX and PUG are trendy
+* **Administrate!** If we create an admin dashboard, we should use the administrate gem
 
-Mobile first Attention à comment on présente le projet pour le jury. Etre clair si on veut du mobile first. Le responsive n'est pas forcément testé sinon.
+## Conf by Guillaume FD
 
-Anglais Eliminatoire dans le code et commentaires. Le plus possible autour également.
-
-Tests Personne ne les fait en pratique, c'est un plus si on en fait quelques uns, mais il ne faut pas perdre de temps là dessus, il faut que le site marche en pratique.
-
-Rubocop Certains jurys passent le code à rubocop pour tester la mise en forme du code.
-
-AJAX Ce n'est pas utilisé dans la vraie vie => Framework du type React.
-
-Bootstrap Ne pas modifier le fichier original : on peut override les class dans un aute fichier (attention ordre d'inclusion des fichiers).
-
-Nom des classes CSS Pour le SEO (référencement) c'est mieux de garder les classes bootstrap et pas des class custom. Si classes custom c'est sympa d'utiliser BEM.
-
-Langages à la mode JSX, PUG.
-
-Admin Utiliser la gem administrate !
+* **Keep merged branches** after PR is merged
+* **Trello or other PM tool** should be shareable with jury and contain history
+* TODO...
