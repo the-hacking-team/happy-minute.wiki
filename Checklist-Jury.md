@@ -15,6 +15,6 @@
 
 ## Conf by Guillaume FD
 
-* **Keep merged branches** after PR is merged
+* **Keep feature branches** after PR is merged
 * **Trello or other PM tool** should be shareable with jury and contain history
 * TODO...
