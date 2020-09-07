@@ -60,3 +60,17 @@ git pull                # There should be no conflicts
 git checkout add-devise
 git merge develop       # Conflicts can happen here and should be fixed
 ```
+
+## Testing in prod
+
+Each contributor should deploy its own heroku app
+```
+heroku create my-own-happy-minute
+```
+
+And set all config variables (ENV) with:
+```
+heroku config set ENV_VAR="value"
+```
+
+And push the feature branch to heroku to test before PR (the easiest way is to go to the Deploy tab on your heroku dashboard and select the specific branch you are working on). Because `git push heroku branch` will only trigger build on branch master or main.
