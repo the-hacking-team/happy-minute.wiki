@@ -1,6 +1,6 @@
 # Checklist
 
-## Meeting with mentor, Sept. 2nd
+## Meeting with mentor (Sept, 2)
 
 * **Follow recommendations** Félix will give us at the end of the first week
 * **Mobile first** : we should be careful how we present our app. Being responsive is usually not a criteria
@@ -13,7 +13,7 @@
 * **Alternatives to HTML** : JSX and PUG are trendy
 * **Administrate!** If we create an admin dashboard, we should use the administrate gem
 
-## Conf by Guillaume FD
+## Conf by Guillaume FD (Sept, 7)
 
 * **Keep feature branches** after PR is merged
 * **Trello or other PM tool** should be shareable with jury and contain history
