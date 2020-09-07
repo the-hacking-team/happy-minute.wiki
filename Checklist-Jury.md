@@ -18,3 +18,5 @@
 * **Keep feature branches** after PR is merged
 * **Trello or other PM tool** should be shareable with jury and contain history
 * **Small commits** commit each small change to each method
+* **Do not Use GitFlow
+* **Minimum comments in the code : a better code being explicitly written, there is less need for comments
