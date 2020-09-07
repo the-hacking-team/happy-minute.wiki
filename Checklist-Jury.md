@@ -20,3 +20,6 @@
 * **Small commits** commit each small change to each method
 * **GitFLow** Do not Use
 * **Minimum comments in the code** : a better code being explicitly written, there is less need for comments
+* **No commented code in the master version : Never do that !
+* **Use the "git pull --prune" to pull develop before merging develop in your branch
+* **It's not necessary to work on creating a TESTING environment for this particular project except if you want it to live after the period
