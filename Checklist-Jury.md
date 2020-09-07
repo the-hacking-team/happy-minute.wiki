@@ -17,4 +17,4 @@
 
 * **Keep feature branches** after PR is merged
 * **Trello or other PM tool** should be shareable with jury and contain history
-* TODO...
+* **Small commits** commit each small change to each method
