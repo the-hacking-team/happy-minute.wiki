@@ -3,12 +3,12 @@
 * Une colonne User Stories recense les Parcours Utilisateurs, sans entrer dans le détail de la programmation
 * Des Programming Tasks détaillées qui se déplacent de Planned | Pending | Done
 * Features Due Dates et Elagantt sont utilisées sur les Programming Tasks et sur les User Stories
-</br>
+<br>
 
 ## GITHUB PROJECT
 * Le KanBan GitHub Project traque les Pull Request : Pull Request Waiting for Review | Approved Pull Request | Pull Request Done
 * Il traque également les Issues ; qui devront être déplacées dans Trello
-</br>
+<br>
  
 ## WORKFLOW TRELLO - GITHUB
 * Chaque Pull Request dans GitHub Project est reliée à une Card du Tableau Trello
