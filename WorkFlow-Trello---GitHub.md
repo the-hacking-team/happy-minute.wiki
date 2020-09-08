@@ -1,18 +1,14 @@
 ##  TRELLO
 * Une Colonne BackLog recense les idées à développer durant le projet
-* Une colonne User Stories recense les Parcours Utilisateurs
-* Des Programming Tasks détaillées qui se déplacent de Planned à Pending à Done
-* Features Due Dates sont utilisées uniquement sur les Programming Tasks
-* Features Elegantt utilisé uniquement sur les User Stories
+* Une colonne User Stories recense les Parcours Utilisateurs, sans entrer dans le détail de la programmation
+* Des Programming Tasks détaillées qui se déplacent de Planned | Pending | Done
+* Features Due Dates et Elagantt sont utilisées sur les Programming Tasks et sur les User Stories
 
 ## GITHUB PROJECT
-* Le GitHub Project traque les Pull Request : Une colonne Pending Pull Request | Une Colonne Pending Review
-* Chaque Pull Request est reliée à une carte du Tableau Trello
-* Chaque task de programmation est répertoriée dans le Trello
+* Le KanBan GitHub Project traque les Pull Request : Pull Request Waiting for Review | Approved Pull Request | Pull Request Done
+* Il traque également les Issues ; qui devront être déplacées dans Trello
  
-
 ## WORKFLOW TRELLO - GITHUB
-*
-*
-*
-*
+* Chaque Pull Request dans GitHub Project est reliée à une Card du Tableau Trello
+* Chaque Programming Issue est recensée dans le KanBan GitHub ; avant d'être convertie en Programming Task dans le Trello
+* Chaque Programming Task détaillée est répertoriée dans le Trello, mais ne sera pas détaillée dans le GitHub Project
