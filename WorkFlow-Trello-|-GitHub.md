@@ -7,7 +7,7 @@
 
 ## GITHUB PROJECT
 * Le KanBan GitHub Project traque les **Pull Request** :<br>Pull Request Waiting for Review | Approved Pull Request | Pull Request Done
-* Il traque également les **Issues** ; qui devront être traduites dans Trello
+* Il traque également les **Programming Issues** ; qui devront être traduites dans Trello
 <br>
  
 ## WORKFLOW TRELLO - GITHUB
