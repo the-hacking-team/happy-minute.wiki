@@ -1,7 +1,7 @@
 ##  TRELLO
 * Une Colonne BackLog recense les idées à développer durant le projet
 * Une colonne User Stories recense les Parcours Utilisateurs
-* Des Programming Tasks détaillées qui se déplace de Planned à Pending à Done
+* Des Programming Tasks détaillées qui se déplacent de Planned à Pending à Done
 * Features Due Dates sont utilisées uniquement sur les Programming Tasks
 * Features Elegantt utilisé uniquement sur les User Stories
 
