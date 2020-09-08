@@ -1,7 +1,7 @@
 ##  TRELLO
 * **BackLog** recense les idées à développer durant le projet
 * **User Stories** recense les Parcours Utilisateurs, sans entrer dans le détail de la programmation
-* Des **Programming Tasks** détaillées qui se déplacent de Planned | Pending | Done
+* Des **Programming Tasks** détaillées qui se déplacent entre Planned | Pending | Done
 * Features **Due Dates** et **Elegantt** sont utilisées sur les Programming Tasks et sur les User Stories
 <br>
 
