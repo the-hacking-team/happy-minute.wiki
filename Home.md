@@ -6,4 +6,6 @@ See [Milestones](Milestones) with the features for each milestone
 
 See [ENV config](ENV-config) to set ENV variable in production
 
+See [Seed](Seed) for passwords of owner / customer / admin in seed
+
 See [our checklist](Checklist-Jury) for the jury :)
