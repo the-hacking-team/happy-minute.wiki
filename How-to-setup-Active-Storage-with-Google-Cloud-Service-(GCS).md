@@ -2,9 +2,9 @@
 
 ## From GCS website: created a new project, a new storage, and credentials:
 
-* Project name: happy-minute
+* Project name: **happy-minute**
 
-* Bucket name: happy-minute-test
+* Bucket name: **happy-minute-test**
 
 * Placed credentials under /config/secrets/ and named the file happy.json
 
